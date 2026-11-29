@@ -1,0 +1,321 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Inter, Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.ad {
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 0px;
+    font-size: 12px;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+li > a , .login > p > a{
+    text-decoration: none;
+    color: black;
+}
+
+.nav-bar {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links,  .login > p{
+   font-size: 14px;
+}
+
+.login {
+    display: flex;
+    gap: 5px;
+
+}
+
+.nav-link-right {
+    display: flex;
+    gap: 10px;
+    margin-left: auto;
+}
+
+.hero-background {
+    height: 600px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("./Assets/images/rodeo-project-management-software-ONe-snuCaqQ-unsplash.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    background-position: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 700px;
+    color: #ffffff;
+}
+
+.hero-text-1{
+    font-style: bold;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 1.4px;
+    vertical-align: middle;
+}
+
+.hero-text-2 {
+    font-weight: 500;
+    font-size: 72px;
+    line-height: 90px;
+    font-style: medium;
+    letter-spacing: -1.8px;
+    vertical-align: middle;
+}
+
+.hero-text-3{
+    font-weight: lighter;
+    font-size: 18px;
+    line-height: 28px;
+
+}
+
+.btn{
+    padding: 25px 0px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.women, .men{
+    padding: 17px 32px;
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #ffffff; 
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    vertical-align: middle;
+}
+
+.women{
+    background-color: #ffffff;  
+}
+
+.men{
+    background-color: #ffffff10;
+    color: #ffffff;
+}
+
+.category{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0px;
+    font-size: 30px;
+    font-weight: 300;
+    line-height: 36px;
+    vertical-align: middle;
+
+}
+
+.category > p::after{
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: black;
+    margin: 10px auto;
+}
+
+.grid-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 100px;
+}
+.image1{
+    background-image: url("./Assets/images/julee-juu-vqZ-1ya53xk-unsplash.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 300px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content:flex-end;
+    align-items: center;
+    color: #ffffff;
+}
+.image1-txt{
+    text-align: center;
+    padding: 20px 0px;
+}
+
+.big{
+    line-height: 32px;
+    font-size: 24px;
+}
+
+.little{
+    padding-top: 5px;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+
+.image2{
+    background-image: url("./Assets/images/evelyn-cespedes-QLSov-QKfWM-unsplash.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 300px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content:flex-end;
+    align-items: center;
+    color: #ffffff;
+}
+
+.image3{
+    background-image: url("./Assets/images/mohamad-khosravi-N_dEi1iG69s-unsplash.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 300px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content:flex-end;
+    align-items: center;
+    color: #ffffff;
+}
+
+.grid-flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+.trend{
+    padding: 0px 60px;
+}
+
+.trend-flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 60px 20px;
+}
+
+.product-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 20px 60px 40px 60px;
+    gap: 40px;
+}
+
+.product1 > img, .product2 > img, .product3 > img, .product4 > img{
+    width: 246px;
+    height: 328px;
+}
+
+.product-pricing{
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+}
+.color-opt{
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 16px;
+    color: #666666;
+}
+
+.crafting-container{
+    display: flex;
+    padding: 100px 60px 0px 60px;
+    gap: 50px;
+    align-items: flex-end;
+    margin-bottom: 0px;
+
+}
+
+.crafting-container > img{
+    width: 604px;
+    height: 780px;
+}
+
+.crafting-txt > h2{
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 45px;
+    padding: 10px 0px;
+}
+
+.our-philosophy{
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.c-t1{
+    font-weight: 400;
+    font-size: 15.50px;
+    line-height: 25.25px;
+}
+
+.pad{
+    padding: 30px 0px;
+}
+
+.c-t2{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    margin-bottom: 50px;
+}
+
+.c-t2::after{
+    content: "";
+    display: block;
+    width: 240px;
+    height: 3px;
+    background-color: black;
+
+}
+
+.foot-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 30px 60px;
+    background-color: black;
+    color: #ffffff;
+}
+
+.column{
+    display: flex;
+    flex-direction: column;
+}
+
+.column > li > a, ul > li > a > i{
+    color: #ffffff;
+}
