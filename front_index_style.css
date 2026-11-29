@@ -39,10 +39,20 @@ li > a , .login > p > a{
 
 .login {
     display: flex;
-    gap: 5px;
+    gap: 10px;
+    align-items: center;
+    vertical-align: middle;
 
 }
 
+.search-input{
+    border-style: solid;
+    border-color: #f8f8f7;
+    background-color: #f8f8f7;
+    padding: 5px;
+    border-radius: 50px;
+    vertical-align: middle;
+}
 .nav-link-right {
     display: flex;
     gap: 10px;
@@ -214,6 +224,23 @@ li > a , .login > p > a{
 
 .trend{
     padding: 0px 60px;
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 36px;
+}
+
+.tfp1{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #a0a0a0;
+}
+.tfp2 > a{
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    color: black;
+    text-decoration: none;
 }
 
 .trend-flex{
@@ -308,7 +335,8 @@ li > a , .login > p > a{
     grid-template-columns: 1fr 1fr 1fr 1fr;
     padding: 30px 60px;
     background-color: black;
-    color: #ffffff;
+    color: #a0a0a0;
+    gap: 5px;
 }
 
 .column{
@@ -316,6 +344,65 @@ li > a , .login > p > a{
     flex-direction: column;
 }
 
-.column > li > a, ul > li > a > i{
+.column > li > a, ul > li > a > i, .foot4 > p {
+    color: #a0a0a0;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.foot-grid > .foot1 > h3 , .foot4 > h4, .foot2 > h4, .foot3 > h4{
     color: #ffffff;
+    padding: 30px 0px;
+}
+
+.foot1 > p{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 22.75px;
+}
+
+.foot4 > p{
+    padding-bottom: 20px;
+}
+
+.icons{
+    padding: 30px 0px;
+}
+
+.copyrights{
+    border-top: #292929 solid;
+    background-color: black;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 60px;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 16px;
+}
+.policy-links > li > a{
+    color: white;
+}
+
+.email{
+    width: 130px;
+    height: 50px;
+    padding: 12px 16px;
+    background-color: #292929;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border: none;
+    border-color: #a0a0a0;
+}
+
+.sub{
+    margin-left: -3px;
+    height: 73px;
+    padding: 12px 16px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-color: #ffffff;
+    border-style: solid;
+
 }
