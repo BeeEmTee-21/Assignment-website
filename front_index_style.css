@@ -1,7 +1,15 @@
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
     font-family: Inter, Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
 }
 
 .ad {
@@ -80,7 +88,6 @@ li > a , .login > p > a{
     background-position: center;
     justify-content: center;
     align-items: center;
-    width: 100%;
 }
 
 .hero-text {
@@ -176,6 +183,8 @@ li > a , .login > p > a{
         display:flex;
         flex-direction: column;
         gap: 50px;
+        width: 100%;
+        align-items: center;
     }
 }
 .image1{
@@ -306,22 +315,23 @@ li > a , .login > p > a{
 @media (max-width: 575.98px){
     .product-grid{
         display: grid;
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+        padding: 20px 20px 40px;
         gap: 10px;
-        
     }
 
     .product1 > img, .product2 > img, .product3 > img, .product4 > img{
-    width: 200px;
-    height: 300px;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 246 / 328;
     }
 
     .product-pricing{
-        width: 200px;
+        width: 100%;
+        gap: 8px;
     }
-
 }
-
 
 .color-opt{
     font-weight: 400;
@@ -377,20 +387,20 @@ li > a , .login > p > a{
 @media (max-width: 575.98px) {
     .crafting-container{
         display: flex;
-        flex-direction: column; 
-        padding: 0px 60px 0px 60px;
+        flex-direction: column;
+        width: 100%;
+        padding: 0px 20px;
     }
 
     .crafting-container > img{
-        width: 402px;
-        height: 580px;
+        width: 100%;
+        max-width: 402px;
+        height: auto;
         display: flex;
         justify-content: center;
         align-self: center;
         border-radius: 10px;
     }
-
-
 }
 
 .c-t2::after{
