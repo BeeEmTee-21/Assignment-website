@@ -33,6 +33,18 @@ li > a , .login > p > a{
     align-items: center;
 }
 
+/* media quries */
+@media (max-width: 575.98px){
+    .nav-bar{
+        display: flex;
+        padding: 20px;
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
 .nav-links,  .login > p{
    font-size: 14px;
 }
@@ -157,6 +169,14 @@ li > a , .login > p > a{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 100px;
+}
+
+@media (max-width:575.98px) {
+    .grid-container{
+        display:flex;
+        flex-direction: column;
+        gap: 50px;
+    }
 }
 .image1{
     background-image: url("./Assets/images/julee-juu-vqZ-1ya53xk-unsplash.jpg");
@@ -407,3 +427,4 @@ li > a , .login > p > a{
     border-style: solid;
 
 }
+
