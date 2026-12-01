@@ -26,7 +26,6 @@ li > a , .login > p > a{
 }
 
 .nav-bar {
-    width:100%;
     display: flex;
     padding: 20px;
     gap: 20px;
