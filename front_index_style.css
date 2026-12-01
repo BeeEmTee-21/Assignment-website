@@ -190,6 +190,7 @@ li > a , .login > p > a{
     justify-content:flex-end;
     align-items: center;
     color: #ffffff;
+    border-radius: 10px;
 }
 .image1-txt{
     text-align: center;
@@ -220,6 +221,7 @@ li > a , .login > p > a{
     justify-content:flex-end;
     align-items: center;
     color: #ffffff;
+    border-radius: 10px;
 }
 
 .image3{
@@ -234,6 +236,7 @@ li > a , .login > p > a{
     justify-content:flex-end;
     align-items: center;
     color: #ffffff;
+    border-radius: 10px;
 }
 
 .grid-flex{
@@ -281,6 +284,7 @@ li > a , .login > p > a{
 .product1 > img, .product2 > img, .product3 > img, .product4 > img{
     width: 246px;
     height: 328px;
+    border-radius: 5px;
 }
 
 .product-pricing{
@@ -290,6 +294,12 @@ li > a , .login > p > a{
     font-weight: 500;
     font-size: 14px;
     line-height: 20px;
+}
+
+.prodi-flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 /* media quries */
@@ -372,7 +382,12 @@ li > a , .login > p > a{
     }
 
     .crafting-container > img{
-        width: 302;
+        width: 402px;
+        height: 580px;
+        display: flex;
+        justify-content: center;
+        align-self: center;
+        border-radius: 10px;
     }
 
 
